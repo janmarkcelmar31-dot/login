@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Registration</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- BOXICONS -->
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+
+<body>
+
+<div class="form">
+
+  <!-- AVATAR -->
+  <div class="avatar">
+    <img src="profiles.jpg" alt="profile">
+  </div>
+
+  <h2><i class="bx bx-user"></i> Student Registration</h2>
+
+  <!-- NAME -->
+ <div class="input-box">
+  <input type="text" placeholder=" " required>
+  <label><i class="bx bx-user"></i> Name</label>
+</div>
+
+  <!-- AGE -->
+  <label><i class="bx bx-calendar-check"></i> Age</label>
+  <input type="number" placeholder="Enter your age">
+
+  <!-- GENDER -->
+  <label><i class="bx bx-male"></i> Gender</label>
+  <div class="inline-group">
+    <label><input type="radio" name="gender"> <i class="bx bx-male"></i> Male</label>
+    <label><input type="radio" name="gender"> <i class="bx bx-female"></i> Female</label>
+  </div>
+
+  <!-- COURSE -->
+  <label><i class="bx bx-education"></i> Course</label>
+  <select>
+    <option>BSIT</option>
+    <option>BSBA</option>
+    <option>BSED</option>
+  </select>
+
+  <!-- HOBBIES -->
+  <label><i class="bx bx-shuttlecock"></i> Hobbies</label>
+  <div class="inline-group">
+    <label><input type="checkbox"> <i class="bx bx-reading"></i> Reading</label>
+    <label><input type="checkbox"> <i class="bx bx-basketball"></i> Sports</label>
+    <label><input type="checkbox"> <i class="bx bx-music"></i> Music</label>
+  </div>
+
+  <!-- SUBJECTS -->
+  <label><i class="bx bx-science"></i> Subjects</label>
+  <select multiple>
+    <option>Information Management</option>
+    <option>Team Sports</option>
+    <option>Statistics Probability</option>
+    <option>Application Development</option>
+   <option>Computer System Hardware</option>
+   <option>Operating System</option>
+  </select>
+
+  <!-- BUTTON -->
+  <button><i class="bx bx-check"></i> Submit</button>
+
+</div>
+
+</body>
+</html>
